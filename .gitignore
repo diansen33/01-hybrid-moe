@@ -1,0 +1,21 @@
+# credentials and local remote-control venv
+.remote_ctl/
+*.ssh_pw
+.git-credentials
+
+# python cache
+__pycache__/
+*.py[cod]
+
+# pulled result bundles and archives
+remote_pull_*/
+*.tar.gz
+*.tar
+*.tgz
+
+# local virtualenvs
+.venv/
+venv/
+
+# large binary reports (text md kept)
+*.docx
