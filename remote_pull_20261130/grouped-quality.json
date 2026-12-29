@@ -1,0 +1,50 @@
+[
+  {
+    "request": "debug",
+    "mode": true,
+    "top1_agreement": 15,
+    "count": 16,
+    "mean_kl": 0.025766484439373016,
+    "mean_nll_delta": 0.01931854709982872
+  },
+  {
+    "request": "debug",
+    "mode": "grouped_bf16",
+    "top1_agreement": 16,
+    "count": 16,
+    "mean_kl": 0.0021122153848409653,
+    "mean_nll_delta": -0.00296527286991477
+  },
+  {
+    "request": "document",
+    "mode": true,
+    "top1_agreement": 15,
+    "count": 16,
+    "mean_kl": 0.02157999575138092,
+    "mean_nll_delta": 0.0018685255199670792
+  },
+  {
+    "request": "document",
+    "mode": "grouped_bf16",
+    "top1_agreement": 16,
+    "count": 16,
+    "mean_kl": 0.001167516689747572,
+    "mean_nll_delta": -0.011550421826541424
+  },
+  {
+    "request": "code_review",
+    "mode": true,
+    "top1_agreement": 14,
+    "count": 16,
+    "mean_kl": 0.019678788259625435,
+    "mean_nll_delta": 0.07456677407026291
+  },
+  {
+    "request": "code_review",
+    "mode": "grouped_bf16",
+    "top1_agreement": 16,
+    "count": 16,
+    "mean_kl": 0.002181760501116514,
+    "mean_nll_delta": -0.005188445560634136
+  }
+]

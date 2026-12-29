@@ -1,0 +1,15 @@
+{
+  "shards": 39,
+  "tensor_bytes": 250173007840,
+  "kinds_bytes": {
+    "main_ep": 231928233984,
+    "tp_lm_head": 1525678080,
+    "replicated_text": 10769155584,
+    "mtp_replicated": 215520256,
+    "vision": 902581728,
+    "mtp_ep": 4831838208
+  },
+  "bf16_weight_gib_per_rank": 24.458958595991135,
+  "mtp_weight_gib_per_rank": 0.48196887969970703,
+  "w4_weight_gib_per_rank": 14.544896095991135
+}
